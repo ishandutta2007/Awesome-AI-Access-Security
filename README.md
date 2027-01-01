@@ -1,3 +1,5 @@
+![Awesome AI Access Security Banner](assets/banner.svg)
+
 # Awesome AI Access Security
 
 ## Top AI Access Security, GenAI DLP & LLM Guardrail Ecosystem

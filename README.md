@@ -65,73 +65,73 @@ The global AI access security, GenAI DLP, and LLM guardrail market is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Self-hosted, RBAC-controlled ChatGPT-style internal portal preventing employees from pasting sensitive data into unapproved public AI sites.
 
-- **[LiteLLM Proxy (with Guardrails & RBAC)](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM Proxy (with Guardrails & RBAC)](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Open-source LLM gateway supporting centralized virtual API keys, per-user/team spend budgets, RBAC, audit logging, and pre/post-call guardrail hooks (Presidio, Lakera, Bedrock).
 
-- **[Mitmproxy](https://github.com/mitmproxy/mitmproxy)** [![GitHub stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
+- **[Mitmproxy](https://github.com/mitmproxy/mitmproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
   Interactive, scriptable open-source HTTPS proxy enabling security teams to inspect, log, and enforce custom Python DLP rules on outbound employee traffic to public GenAI APIs.
 
-- **[Kong Gateway (AI Prompt Guard & Proxy Plugins)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (AI Prompt Guard & Proxy Plugins)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native open-source API gateway providing centralized credential injection, regex-based prompt allow/deny lists, and token rate limiting for enterprise AI access.
 
-- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub_Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
   Open-source LLM observability, trace auditing, and prompt/response compliance logging across internal AI applications.
 
-- **[TruffleHog (Prompt Secret Scanning)](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+- **[TruffleHog (Prompt Secret Scanning)](https://github.com/trufflesecurity/trufflehog)** [![GitHub_Stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
   High-precision open-source secret scanner adaptable into LLM proxy pipelines to detect and block accidental pasting of AWS keys, tokens, and credentials into AI prompts.
 
-- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
+- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub_Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Automated open-source red-teaming and CI/CD regression testing of prompt injection and PII leakage defenses.
 
-- **[Apache APISIX (AI Plugins)](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX (AI Plugins)](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   High-performance open-source API gateway featuring native `ai-proxy`, `ai-rate-limiting`, and `ai-prompt-guard` plugins to inspect and restrict LLM traffic at the network edge.
 
-- **[Garak (LLM Vulnerability Scanner)](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
+- **[Garak (LLM Vulnerability Scanner)](https://github.com/NVIDIA/garak)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
   Open-source generative AI red-teaming and vulnerability scanner probing LLMs for jailbreaks, data leakage, prompt injection, and unauthorized tool execution.
 
-- **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** [![GitHub stars](https://img.shields.io/github/stars/Portkey-AI/gateway?style=social&color=white)](https://github.com/Portkey-AI/gateway/stargazers)  
+- **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/Portkey-AI/gateway?style=social&color=white)](https://github.com/Portkey-AI/gateway/stargazers)  
   Lightweight open-source AI gateway written in TypeScript offering centralized key governance, request logging, rate limiting, and pluggable input/output security guardrails.
 
-- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Industry-standard open-source data protection and anonymization SDK leveraging NLP and regex recognizers to detect and redact PII before prompts reach external AI models.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   Fine-grained, policy-as-code authorization governing which users, roles, and AI agents can invoke specific models or RAG indices.
 
-- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
   Programmable open-source toolkit for adding topical, safety, and security guardrails to LLM-based conversational systems using Colang dialog flows and verification checks.
 
-- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Open-source Python framework for validating, structuring, and enforcing compliance policies on LLM inputs and outputs using composable Hub validators.
 
-- **[Helicone](https://github.com/helicone/helicone)** [![GitHub stars](https://img.shields.io/github/stars/helicone/helicone?style=social&color=white)](https://github.com/helicone/helicone/stargazers)  
+- **[Helicone](https://github.com/helicone/helicone)** [![GitHub_Stars](https://img.shields.io/github/stars/helicone/helicone?style=social&color=white)](https://github.com/helicone/helicone/stargazers)  
   Open-source LLM observability and AI gateway platform providing centralized proxy routing, rate limiting, prompt logging, and cost/access governance.
 
-- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Open-source AI quality and security testing framework that automatically scans LLM applications for prompt injection, sensitive information disclosure, and hallucination vulnerabilities.
 
-- **[LlamaFirewall / Purple Llama (Meta)](https://github.com/meta-llama/PurpleLlama)** [![GitHub stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
+- **[LlamaFirewall / Purple Llama (Meta)](https://github.com/meta-llama/PurpleLlama)** [![GitHub_Stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
   Suite of open-source AI safety and security tools including Llama Guard, Prompt Guard (jailbreak/injection classifier), and CyberSecEval benchmarks for LLM access protection.
 
-- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Comprehensive open-source security toolkit for LLMs providing input/output scanners for PII anonymization, prompt injection detection, secret scanning, and toxicity filtering.
 
-- **[Squid Proxy / ICAP DLP Integrations](https://github.com/squid-cache/squid)** [![GitHub stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
+- **[Squid Proxy / ICAP DLP Integrations](https://github.com/squid-cache/squid)** [![GitHub_Stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
   Battle-tested open-source caching and forward web proxy supporting SSL bump inspection, domain allow/block lists for Shadow AI control, and ICAP DLP filtering.
 
-- **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers)  
+- **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers)  
   Official open-source Envoy Proxy extension on Kubernetes Gateway API providing zero-trust traffic routing, JWT/OIDC authentication, and token rate limiting for LLM endpoints.
 
-- **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
+- **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
   Self-hardening open-source prompt injection detector combining heuristic rules, dedicated LLM classification, vector similarity databases, and canary token leak detection.
 
-- **[Vigil LLM](https://github.com/deadbits/vigil-llm)** [![GitHub stars](https://img.shields.io/github/stars/deadbits/vigil-llm?style=social&color=white)](https://github.com/deadbits/vigil-llm/stargazers)  
+- **[Vigil LLM](https://github.com/deadbits/vigil-llm)** [![GitHub_Stars](https://img.shields.io/github/stars/deadbits/vigil-llm?style=social&color=white)](https://github.com/deadbits/vigil-llm/stargazers)  
   Open-source security scanner for assessing LLM prompts and responses against prompt injections, jailbreaks, and sensitive data leaks using vector-db signatures and heuristics.
 
-- **[PyRIT (Python Risk Identification Tool for GenAI)](https://github.com/Azure/PyRIT)** [![GitHub stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
+- **[PyRIT (Python Risk Identification Tool for GenAI)](https://github.com/Azure/PyRIT)** [![GitHub_Stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
   Open-source automation framework developed by Microsoft's AI Red Team to systematically test and audit generative AI endpoints for access and safety weaknesses.
 
 ### ✨ Additional Strong Open-Source Options

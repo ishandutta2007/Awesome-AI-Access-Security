@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks AI Access Security](https://paloaltonetworks.com)**  
-
-  Zero-trust AI visibility and control solution that discovers shadow GenAI usage, assesses app risk scores, and enforces real-time Data Loss Prevention (DLP) policies across employee prompts.
-
-
-
-- **[Zscaler AI Data Protection (Zero Trust Exchange)](https://zscaler.com)**  
-
-  Cloud-native security service edge (SSE) offering inline inspection of AI traffic, prompt/response DLP enforcement, browser isolation, and granular GenAI app access controls.
-
-
-
-- **[Netskope (GenAI Security & CASB)](https://netskope.com)**  
-
-  Cloud security platform providing real-time visibility into thousands of GenAI applications, inline data classification, coaching pop-ups, and sensitive upload blocking.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  Cloud-native AI DLP platform utilizing machine learning detectors to identify, redact, and block PII, PCI, PHI, and API secrets submitted to ChatGPT, Claude, and internal LLMs.
-
-
-
-- **[Harmonic Security](https://harmonic.security)**  
-
-  Data protection platform for generative AI that discovers shadow AI adoption across browsers and prevents proprietary source code, financial data, and PII from leaking into public models.
-
-
-
-- **[Lasso Security](https://lasso.security)**  
-
-  End-to-end GenAI security suite protecting browser extensions, developer copilots, and enterprise LLM APIs against prompt injection, jailbreaks, and sensitive data exposure.
-
-
-
-- **[WitnessAI](https://witness.ai)**  
-
-  Enterprise AI governance and security platform enabling safe AI adoption through real-time prompt observability, policy enforcement, shadow AI discovery, and compliance auditing.
-
-
-
-- **[Aim Security](https://aim.security)**  
-
-  Enterprise AI security platform offering centralized discovery, posture management, and runtime firewall protection for public GenAI tools, copilots, and custom LLM apps.
-
-
-
-- **[Apex Security](https://apexsecurity.ai)**  
-
-  AI security and governance platform monitoring user and agent interactions across SaaS AI tools and foundation model APIs to detect anomalous behavior and data leaks.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Model-agnostic AI security and red-teaming platform providing real-time inference-layer guardrails against prompt injections, toxic outputs, and confidential data exfiltration.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Palo Alto Networks AI Access Security](https://paloaltonetworks.com)** | Zero-trust AI visibility and control solution that discovers shadow GenAI usage, assesses app risk scores, and enforces real-time Data Loss Prevention (DLP) policies across employee prompts. | ~$10/user/mo (est. enterprise add-on) | Interactive web demo; EVAL license via sales |
+| **[Zscaler AI Data Protection (Zero Trust Exchange)](https://zscaler.com)** | Cloud-native security service edge (SSE) offering inline inspection of AI traffic, prompt/response DLP enforcement, browser isolation, and granular GenAI app access controls. | ~$50–$60/user/yr (est. add-on; $72+/user/yr base) | Guided PoC & live demo via sales |
+| **[Netskope (GenAI Security & CASB)](https://netskope.com)** | Cloud security platform providing real-time visibility into thousands of GenAI applications, inline data classification, coaching pop-ups, and sensitive upload blocking. | ~$8/user/mo (est. SSE/CASB tier) | Guided PoC pilot via sales |
+| **[Nightfall AI](https://nightfall.ai)** | Cloud-native AI DLP platform utilizing machine learning detectors to identify, redact, and block PII, PCI, PHI, and API secrets submitted to ChatGPT, Claude, and internal LLMs. | ~$15/user/mo (est. annual) | 7-day Proof of Value (POV) via sales |
+| **[Harmonic Security](https://harmonic.security)** | Data protection platform for generative AI that discovers shadow AI adoption across browsers and prevents proprietary source code, financial data, and PII from leaking into public models. | ~$12/user/mo (est. enterprise) | Guided enterprise PoC via sales |
+| **[Lasso Security](https://lasso.security)** | End-to-end GenAI security suite protecting browser extensions, developer copilots, and enterprise LLM APIs against prompt injection, jailbreaks, and sensitive data exposure. | ~$20/user/mo (est. tiered) | Free trial & demo via sales |
+| **[WitnessAI](https://witness.ai)** | Enterprise AI governance and security platform enabling safe AI adoption through real-time prompt observability, policy enforcement, shadow AI discovery, and compliance auditing. | ~$15/user/mo (est. usage/per-user) | Guided enterprise PoC via sales |
+| **[Aim Security](https://aim.security)** | Enterprise AI security platform offering centralized discovery, posture management, and runtime firewall protection for public GenAI tools, copilots, and custom LLM apps. | ~$25k/yr (est. enterprise min.) | Guided PoC via sales / AWS Marketplace |
+| **[Apex Security](https://apexsecurity.ai)** | AI security and governance platform monitoring user and agent interactions across SaaS AI tools and foundation model APIs to detect anomalous behavior and data leaks. | ~$20k/yr (est. enterprise min.) | Guided PoC via sales (Tenable) |
+| **[CalypsoAI](https://calypsoai.com)** | Model-agnostic AI security and red-teaming platform providing real-time inference-layer guardrails against prompt injections, toxic outputs, and confidential data exfiltration. | ~$100k/yr (enterprise marketplace min.) | Guided PoC via sales (F5) |
 
 
 

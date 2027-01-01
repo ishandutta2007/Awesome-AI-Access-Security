@@ -153,3 +153,13 @@ The global AI access security, GenAI DLP, and LLM guardrail market is estimated 
 2. Add/edit entries in `README.md` (follow existing format).
 
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Access-Security&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Access-Security&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome AI Access Security**! If you found this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing** this repository with your team and community.
+
+[![Sponsor](https://img.shields.io/badge/Buy%20me%20a%20coffee-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)

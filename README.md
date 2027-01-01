@@ -1,18 +1,12 @@
-# Awesome-AI-Access-Security
+# Awesome AI Access Security
 
-## Top AI Access Security Ecosystem
+## Top AI Access Security, GenAI DLP & LLM Guardrail Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on Shadow AI Discovery, GenAI Data Loss Prevention (DLP), Prompt Injection Guardrails, AI Gateway Governance & PII Redaction*  
-
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Access Security**. These tools monitor, govern, and secure employee and application interactions with Large Language Models (LLMs), AI agents, and SaaS GenAI tools—preventing sensitive data leakage, detecting shadow AI usage, blocking prompt injections, and enforcing zero-trust access policies.
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Access Security** and **LLM Governance**. These tools monitor, govern, and secure employee and application interactions with Large Language Models (LLMs), AI agents, and SaaS GenAI tools—preventing sensitive data leakage, detecting shadow AI usage, blocking prompt injections, and enforcing zero-trust AI access policies.
 
 
 

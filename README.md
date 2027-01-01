@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI access security, GenAI DLP, and LLM guardrail market is estimated at **$2.5B–$4.0B in 2026–2027**, growing rapidly at 35%+ CAGR as enterprises race to govern shadow AI and agentic workflows. The sector is **moderately fragmented**, featuring a dual structure where large SASE/SSE incumbents (Palo Alto Networks, Zscaler, Netskope) bundle AI access controls into existing enterprise suites while specialized startups (and recent acquisitions by Cato, Tenable, and F5) compete on deep runtime guardrails and prompt-level DLP.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global AI access security, GenAI DLP, and LLM guardrail market is estimated 
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Self-hosted, RBAC-controlled ChatGPT-style internal portal preventing employees from pasting sensitive data into unapproved public AI sites.
@@ -128,7 +128,7 @@ The global AI access security, GenAI DLP, and LLM guardrail market is estimated 
 - **[PyRIT (Python Risk Identification Tool for GenAI)](https://github.com/Azure/PyRIT)** [![GitHub stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
   Open-source automation framework developed by Microsoft's AI Red Team to systematically test and audit generative AI endpoints for access and safety weaknesses.
 
-### Additional Strong Open-Source Options
+### ✨ Additional Strong Open-Source Options
 
 - Many community **Nginx/Envoy LLM DLP Lua scripts** and **browser extension Shadow AI domain blocklists**.
 
@@ -138,7 +138,7 @@ The global AI access security, GenAI DLP, and LLM guardrail market is estimated 
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 

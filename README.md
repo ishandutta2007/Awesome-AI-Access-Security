@@ -1,125 +1,247 @@
 # Awesome-AI-Access-Security
 
-# Top AI Access Security Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Shadow AI Discovery, GenAI Data Loss Prevention (DLP), Prompt Injection Guardrails, AI Gateway Governance & PII Redaction*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Access Security**. These tools monitor, govern, and secure employee and application interactions with Large Language Models (LLMs), AI agents, and SaaS GenAI tools—preventing sensitive data leakage, detecting shadow AI usage, blocking prompt injections, and enforcing zero-trust access policies.
-
-**Examples** include Palo Alto Networks AI Access Security, Zscaler AI Data Protection, Netskope, Nightfall AI, Harmonic Security, Lasso Security, WitnessAI, Aim Security, Apex Security, and CalypsoAI (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, input/output LLM guardrails, automated PII/secret redaction proxies, AI firewall gateways, and prompt injection scanners — ideal for AI security engineers, CISOs, and platform teams building safe, compliant AI adoption pipelines.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Palo Alto Networks AI Access Security](https://paloaltonetworks.com)**  
-  Zero-trust AI visibility and control solution that discovers shadow GenAI usage, assesses app risk scores, and enforces real-time Data Loss Prevention (DLP) policies across employee prompts.
-
-- **[Zscaler AI Data Protection (Zero Trust Exchange)](https://zscaler.com)**  
-  Cloud-native security service edge (SSE) offering inline inspection of AI traffic, prompt/response DLP enforcement, browser isolation, and granular GenAI app access controls.
-
-- **[Netskope (GenAI Security & CASB)](https://netskope.com)**  
-  Cloud security platform providing real-time visibility into thousands of GenAI applications, inline data classification, coaching pop-ups, and sensitive upload blocking.
-
-- **[Nightfall AI](https://nightfall.ai)**  
-  Cloud-native AI DLP platform utilizing machine learning detectors to identify, redact, and block PII, PCI, PHI, and API secrets submitted to ChatGPT, Claude, and internal LLMs.
-
-- **[Harmonic Security](https://harmonic.security)**  
-  Data protection platform for generative AI that discovers shadow AI adoption across browsers and prevents proprietary source code, financial data, and PII from leaking into public models.
-
-- **[Lasso Security](https://lasso.security)**  
-  End-to-end GenAI security suite protecting browser extensions, developer copilots, and enterprise LLM APIs against prompt injection, jailbreaks, and sensitive data exposure.
-
-- **[WitnessAI](https://witness.ai)**  
-  Enterprise AI governance and security platform enabling safe AI adoption through real-time prompt observability, policy enforcement, shadow AI discovery, and compliance auditing.
-
-- **[Aim Security](https://aim.security)**  
-  Enterprise AI security platform offering centralized discovery, posture management, and runtime firewall protection for public GenAI tools, copilots, and custom LLM apps.
-
-- **[Apex Security](https://apexsecurity.ai)**  
-  AI security and governance platform monitoring user and agent interactions across SaaS AI tools and foundation model APIs to detect anomalous behavior and data leaks.
-
-- **[CalypsoAI](https://calypsoai.com)**  
-  Model-agnostic AI security and red-teaming platform providing real-time inference-layer guardrails against prompt injections, toxic outputs, and confidential data exfiltration.
-
-## Open-Source GitHub Projects
-
-- **[LLM Guard (Protect AI)](https://github.com)**  
-  Comprehensive open-source security toolkit for LLMs providing input/output scanners for PII anonymization, prompt injection detection, secret scanning, and toxicity filtering.
-
-- **[NVIDIA NeMo Guardrails](https://github.com)**  
-  Programmable open-source toolkit for adding topical, safety, and security guardrails to LLM-based conversational systems using Colang dialog flows and verification checks.
-
-- **[Microsoft Presidio](https://github.com)**  
-  Industry-standard open-source data protection and anonymization SDK leveraging NLP and regex recognizers to detect and redact PII before prompts reach external AI models.
-
-- **[LlamaFirewall / Purple Llama (Meta)](https://github.com)**  
-  Suite of open-source AI safety and security tools including Llama Guard, Prompt Guard (jailbreak/injection classifier), and CyberSecEval benchmarks for LLM access protection.
-
-- **[Rebuff](https://github.com)**  
-  Self-hardening open-source prompt injection detector combining heuristic rules, dedicated LLM classification, vector similarity databases, and canary token leak detection.
-
-- **[Vigil LLM](https://github.com)**  
-  Open-source security scanner for assessing LLM prompts and responses against prompt injections, jailbreaks, and sensitive data leaks using vector-db signatures and heuristics.
-
-- **[Giskard](https://github.com)**  
-  Open-source AI quality and security testing framework that automatically scans LLM applications for prompt injection, sensitive information disclosure, and hallucination vulnerabilities.
-
-- **[Garak (LLM Vulnerability Scanner)](https://github.com)**  
-  Open-source generative AI red-teaming and vulnerability scanner probing LLMs for jailbreaks, data leakage, prompt injection, and unauthorized tool execution.
-
-- **[PyRIT (Python Risk Identification Tool for GenAI)](https://github.com)**  
-  Open-source automation framework developed by Microsoft's AI Red Team to systematically test and audit generative AI endpoints for access and safety weaknesses.
-
-- **[LiteLLM Proxy (with Guardrails & RBAC)](https://github.com)**  
-  Open-source LLM gateway supporting centralized virtual API keys, per-user/team spend budgets, RBAC, audit logging, and pre/post-call guardrail hooks (Presidio, Lakera, Bedrock).
-
-- **[Portkey AI Gateway](https://github.com)**  
-  Lightweight open-source AI gateway written in TypeScript offering centralized key governance, request logging, rate limiting, and pluggable input/output security guardrails.
-
-- **[Envoy AI Gateway](https://github.com)**  
-  Official open-source Envoy Proxy extension on Kubernetes Gateway API providing zero-trust traffic routing, JWT/OIDC authentication, and token rate limiting for LLM endpoints.
-
-- **[Apache APISIX (AI Plugins)](https://github.com)**  
-  High-performance open-source API gateway featuring native `ai-proxy`, `ai-rate-limiting`, and `ai-prompt-guard` plugins to inspect and restrict LLM traffic at the network edge.
-
-- **[Kong Gateway (AI Prompt Guard & Proxy Plugins)](https://github.com)**  
-  Cloud-native open-source API gateway providing centralized credential injection, regex-based prompt allow/deny lists, and token rate limiting for enterprise AI access.
-
-- **[Mitmproxy](https://github.com)**  
-  Interactive, scriptable open-source HTTPS proxy enabling security teams to inspect, log, and enforce custom Python DLP rules on outbound employee traffic to public GenAI APIs.
-
-- **[Squid Proxy / ICAP DLP Integrations](https://github.com)**  
-  Battle-tested open-source caching and forward web proxy supporting SSL bump inspection, domain allow/block lists for Shadow AI control, and ICAP DLP filtering.
-
-- **[TruffleHog / Gitleaks (Prompt Secret Scanning)](https://github.com)**  
-  High-precision open-source secret scanners adaptable into LLM proxy pipelines to detect and block accidental pasting of AWS keys, tokens, and credentials into AI prompts.
-
-- **[Guardrails AI](https://github.com)**  
-  Open-source Python framework for validating, structuring, and enforcing compliance policies on LLM inputs and outputs using composable Hub validators.
-
-### Additional Strong Open-Source Options
-
-- **[Open Policy Agent (OPA)](https://github.com)** for fine-grained, policy-as-code authorization governing which users, roles, and AI agents can invoke specific models or RAG indices.
-- **[Langfuse](https://github.com)** for open-source LLM observability, trace auditing, and prompt/response compliance logging across internal AI applications.
-- **[Open WebUI](https://github.com)** for self-hosted, RBAC-controlled ChatGPT-style internal portal preventing employees from pasting sensitive data into unapproved public AI sites.
-- **[Promptfoo](https://github.com)** for automated open-source red-teaming and CI/CD regression testing of prompt injection and PII leakage defenses.
-- Many community **Nginx/Envoy LLM DLP Lua scripts** and **browser extension Shadow AI domain blocklists**.
-
-**Frameworks for building custom systems**: Combine **LiteLLM Proxy** or **Envoy AI Gateway** (centralized auth & routing) with **Microsoft Presidio** (PII redaction), **LLM Guard / NeMo Guardrails** (prompt injection & safety checks), **Open Policy Agent** (RBAC authorization), and **Open WebUI + Langfuse** (governed internal chat & audit logs) for an end-to-end open-source AI access security stack.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
+## Top AI Access Security Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on Shadow AI Discovery, GenAI Data Loss Prevention (DLP), Prompt Injection Guardrails, AI Gateway Governance & PII Redaction*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Access Security**. These tools monitor, govern, and secure employee and application interactions with Large Language Models (LLMs), AI agents, and SaaS GenAI tools—preventing sensitive data leakage, detecting shadow AI usage, blocking prompt injections, and enforcing zero-trust access policies.
+
+
+
+**Examples** include Palo Alto Networks AI Access Security, Zscaler AI Data Protection, Netskope, Nightfall AI, Harmonic Security, Lasso Security, WitnessAI, Aim Security, Apex Security, and CalypsoAI (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, input/output LLM guardrails, automated PII/secret redaction proxies, AI firewall gateways, and prompt injection scanners — ideal for AI security engineers, CISOs, and platform teams building safe, compliant AI adoption pipelines.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Palo Alto Networks AI Access Security](https://paloaltonetworks.com)**  
+
+  Zero-trust AI visibility and control solution that discovers shadow GenAI usage, assesses app risk scores, and enforces real-time Data Loss Prevention (DLP) policies across employee prompts.
+
+
+
+- **[Zscaler AI Data Protection (Zero Trust Exchange)](https://zscaler.com)**  
+
+  Cloud-native security service edge (SSE) offering inline inspection of AI traffic, prompt/response DLP enforcement, browser isolation, and granular GenAI app access controls.
+
+
+
+- **[Netskope (GenAI Security & CASB)](https://netskope.com)**  
+
+  Cloud security platform providing real-time visibility into thousands of GenAI applications, inline data classification, coaching pop-ups, and sensitive upload blocking.
+
+
+
+- **[Nightfall AI](https://nightfall.ai)**  
+
+  Cloud-native AI DLP platform utilizing machine learning detectors to identify, redact, and block PII, PCI, PHI, and API secrets submitted to ChatGPT, Claude, and internal LLMs.
+
+
+
+- **[Harmonic Security](https://harmonic.security)**  
+
+  Data protection platform for generative AI that discovers shadow AI adoption across browsers and prevents proprietary source code, financial data, and PII from leaking into public models.
+
+
+
+- **[Lasso Security](https://lasso.security)**  
+
+  End-to-end GenAI security suite protecting browser extensions, developer copilots, and enterprise LLM APIs against prompt injection, jailbreaks, and sensitive data exposure.
+
+
+
+- **[WitnessAI](https://witness.ai)**  
+
+  Enterprise AI governance and security platform enabling safe AI adoption through real-time prompt observability, policy enforcement, shadow AI discovery, and compliance auditing.
+
+
+
+- **[Aim Security](https://aim.security)**  
+
+  Enterprise AI security platform offering centralized discovery, posture management, and runtime firewall protection for public GenAI tools, copilots, and custom LLM apps.
+
+
+
+- **[Apex Security](https://apexsecurity.ai)**  
+
+  AI security and governance platform monitoring user and agent interactions across SaaS AI tools and foundation model APIs to detect anomalous behavior and data leaks.
+
+
+
+- **[CalypsoAI](https://calypsoai.com)**  
+
+  Model-agnostic AI security and red-teaming platform providing real-time inference-layer guardrails against prompt injections, toxic outputs, and confidential data exfiltration.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[LLM Guard (Protect AI)](https://github.com)**  
+
+  Comprehensive open-source security toolkit for LLMs providing input/output scanners for PII anonymization, prompt injection detection, secret scanning, and toxicity filtering.
+
+
+
+- **[NVIDIA NeMo Guardrails](https://github.com)**  
+
+  Programmable open-source toolkit for adding topical, safety, and security guardrails to LLM-based conversational systems using Colang dialog flows and verification checks.
+
+
+
+- **[Microsoft Presidio](https://github.com)**  
+
+  Industry-standard open-source data protection and anonymization SDK leveraging NLP and regex recognizers to detect and redact PII before prompts reach external AI models.
+
+
+
+- **[LlamaFirewall / Purple Llama (Meta)](https://github.com)**  
+
+  Suite of open-source AI safety and security tools including Llama Guard, Prompt Guard (jailbreak/injection classifier), and CyberSecEval benchmarks for LLM access protection.
+
+
+
+- **[Rebuff](https://github.com)**  
+
+  Self-hardening open-source prompt injection detector combining heuristic rules, dedicated LLM classification, vector similarity databases, and canary token leak detection.
+
+
+
+- **[Vigil LLM](https://github.com)**  
+
+  Open-source security scanner for assessing LLM prompts and responses against prompt injections, jailbreaks, and sensitive data leaks using vector-db signatures and heuristics.
+
+
+
+- **[Giskard](https://github.com)**  
+
+  Open-source AI quality and security testing framework that automatically scans LLM applications for prompt injection, sensitive information disclosure, and hallucination vulnerabilities.
+
+
+
+- **[Garak (LLM Vulnerability Scanner)](https://github.com)**  
+
+  Open-source generative AI red-teaming and vulnerability scanner probing LLMs for jailbreaks, data leakage, prompt injection, and unauthorized tool execution.
+
+
+
+- **[PyRIT (Python Risk Identification Tool for GenAI)](https://github.com)**  
+
+  Open-source automation framework developed by Microsoft's AI Red Team to systematically test and audit generative AI endpoints for access and safety weaknesses.
+
+
+
+- **[LiteLLM Proxy (with Guardrails & RBAC)](https://github.com)**  
+
+  Open-source LLM gateway supporting centralized virtual API keys, per-user/team spend budgets, RBAC, audit logging, and pre/post-call guardrail hooks (Presidio, Lakera, Bedrock).
+
+
+
+- **[Portkey AI Gateway](https://github.com)**  
+
+  Lightweight open-source AI gateway written in TypeScript offering centralized key governance, request logging, rate limiting, and pluggable input/output security guardrails.
+
+
+
+- **[Envoy AI Gateway](https://github.com)**  
+
+  Official open-source Envoy Proxy extension on Kubernetes Gateway API providing zero-trust traffic routing, JWT/OIDC authentication, and token rate limiting for LLM endpoints.
+
+
+
+- **[Apache APISIX (AI Plugins)](https://github.com)**  
+
+  High-performance open-source API gateway featuring native `ai-proxy`, `ai-rate-limiting`, and `ai-prompt-guard` plugins to inspect and restrict LLM traffic at the network edge.
+
+
+
+- **[Kong Gateway (AI Prompt Guard & Proxy Plugins)](https://github.com)**  
+
+  Cloud-native open-source API gateway providing centralized credential injection, regex-based prompt allow/deny lists, and token rate limiting for enterprise AI access.
+
+
+
+- **[Mitmproxy](https://github.com)**  
+
+  Interactive, scriptable open-source HTTPS proxy enabling security teams to inspect, log, and enforce custom Python DLP rules on outbound employee traffic to public GenAI APIs.
+
+
+
+- **[Squid Proxy / ICAP DLP Integrations](https://github.com)**  
+
+  Battle-tested open-source caching and forward web proxy supporting SSL bump inspection, domain allow/block lists for Shadow AI control, and ICAP DLP filtering.
+
+
+
+- **[TruffleHog / Gitleaks (Prompt Secret Scanning)](https://github.com)**  
+
+  High-precision open-source secret scanners adaptable into LLM proxy pipelines to detect and block accidental pasting of AWS keys, tokens, and credentials into AI prompts.
+
+
+
+- **[Guardrails AI](https://github.com)**  
+
+  Open-source Python framework for validating, structuring, and enforcing compliance policies on LLM inputs and outputs using composable Hub validators.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Open Policy Agent (OPA)](https://github.com)** for fine-grained, policy-as-code authorization governing which users, roles, and AI agents can invoke specific models or RAG indices.
+
+- **[Langfuse](https://github.com)** for open-source LLM observability, trace auditing, and prompt/response compliance logging across internal AI applications.
+
+- **[Open WebUI](https://github.com)** for self-hosted, RBAC-controlled ChatGPT-style internal portal preventing employees from pasting sensitive data into unapproved public AI sites.
+
+- **[Promptfoo](https://github.com)** for automated open-source red-teaming and CI/CD regression testing of prompt injection and PII leakage defenses.
+
+- Many community **Nginx/Envoy LLM DLP Lua scripts** and **browser extension Shadow AI domain blocklists**.
+
+
+
+**Frameworks for building custom systems**: Combine **LiteLLM Proxy** or **Envoy AI Gateway** (centralized auth & routing) with **Microsoft Presidio** (PII redaction), **LLM Guard / NeMo Guardrails** (prompt injection & safety checks), **Open Policy Agent** (RBAC authorization), and **Open WebUI + Langfuse** (governed internal chat & audit logs) for an end-to-end open-source AI access security stack.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.

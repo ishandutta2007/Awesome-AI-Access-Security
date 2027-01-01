@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI access security, GenAI DLP, and LLM guardrail market is estimated at **$2.5B–$4.0B in 2026–2027**, growing rapidly at 35%+ CAGR as enterprises race to govern shadow AI and agentic workflows. The sector is **moderately fragmented**, featuring a dual structure where large SASE/SSE incumbents (Palo Alto Networks, Zscaler, Netskope) bundle AI access controls into existing enterprise suites while specialized startups (and recent acquisitions by Cato, Tenable, and F5) compete on deep runtime guardrails and prompt-level DLP.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
